@@ -1,0 +1,175 @@
+[
+    {
+        "eventCategory": "Tech Conference",
+        "type": "Offline Event",
+        "details": {
+            "description": "Top tech conferences in 2026 focus on AI, cloud, and IT infrastructure, with major global events including Ai4 2026 (Las Vegas), Dell Technologies World, and Cisco Live!. India-based events include KubeCon + CloudNativeCon India 2026 and various AI/IT summits in Bengaluru and Mumbai. These events focus on AI, digital transformation, and cybersecurity.",
+            "eventFromDate": "Thu Jul 13 2023 . 7:00:00 AM IST",
+            "eventToDate": "Thu Jul 13 2023 . 9:00:00 AM IST",
+            "venue": "Whitefield, Bangalore",
+            "cost": 3000,
+            "hostedBy":"Tech Experts"
+        },
+        "speakers": [
+            {
+                "name": "Tanay Pratap",
+                "role": "Programing Influencer",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "name": "Shraddha Khapra",
+                "role": "Programing Influencer",
+                "image": "https://images.pexels.com/photos/36689542/pexels-photo-36689542.jpeg"
+        }],
+        "dressCode": "Formal",
+        "ageRestriction": "18 and Above",
+        "eventTags": ["tech"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "eventCategory": "Design Workshop",
+        "type": "Offline Event",
+        "details": {
+            "description": "When this Design Workshop started our work with NASA to redesign NASA.gov (read the case study), we conducted a design workshop marked by high stakes and ambitious goals. In this article, I’ll share the five fundamental activities we used in the workshop and some of the artifacts that came from it. These activities, paired with a strong alignment of workshop benefits, provide a blueprint for how to run a design workshop where designers are empowered 💪, stakeholders are psyched 🙌, and teams are aligned 🤝. The workshop I detail can take a variety of names: strategy workshop, discovery workshop, kickoff workshop, or just a design workshop. No matter what you call it, the most important piece is that your workshop happens early in your project and kicks off a design exploration phase.",
+            "eventFromDate": "Mon Jul 10 2023 . 2:00:00 PM IST",
+            "eventToDate": "Mon Jul 10 2023 . 4:00:00 PM IST",
+            "venue": "Whitefield, Bangalore",
+            "cost": 5000,
+            "hostedBy":"Design Experts"
+        },
+        "speakers": [
+            {
+                "name": "Paresh Khatri",
+                "role": "Design Specialist",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "name": "Saptarshi Prakash",
+                "role": "Design Specialist",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+    ],
+        "dressCode": "Formal",
+        "ageRestriction": "18 and Above",
+        "eventTags": ["design"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    
+    {
+        "eventCategory": "Marketing Seminar",
+        "type": "Offline Event",
+        "details": {
+            "description": "A marketing seminar is a structured, interactive educational event—ranging from a few hours to multi-day sessions—designed to teach current marketing strategies, consumer behavior, and digital tools. It focuses on actionable insights through expert lectures, case studies, and workshops covering topics like branding, SEO, and ROI analytics.",
+            "eventFromDate": "Mon Jul 10 2023 . 2:00:00 PM IST",
+            "eventToDate": "Mon Jul 10 2023 . 4:00:00 PM IST",
+            "venue": "Whitefield, Bangalore",
+            "cost": 5000,
+            "hostedBy":"Marketing Experts"
+        },
+        "speakers": [
+            {
+                "name": "Harish Bijoor",
+                "role": "Marketing Manager",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "name": "Santosh Desai",
+                "role": "Marketing Manager",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+    ],
+        "dressCode": "Formal",
+        "ageRestriction": "18 and Above",
+        "eventTags": ["marketing", "digital"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+
+    {
+        "eventCategory": "Business Conference and Networking",
+        "type": "Online Event",
+        "details": {
+            "description": "A marketing seminar is a structured, interactive educational event—ranging from a few hours to multi-day sessions—designed to teach current marketing strategies, consumer behavior, and digital tools. It focuses on actionable insights through expert lectures, case studies, and workshops covering topics like branding, SEO, and ROI analytics.",
+            "eventFromDate": "Fri Sep 14 2023 . 10:00:00 AM IST",
+            "eventToDate": "Fri Sep 14 2023 . 12:00:00 PM IST",
+            "venue": "Vashi, Navi Mumbai",
+            "cost": 3000,
+            "hostedBy":"Business Experts"
+        },
+        "speakers": [
+            {
+                "name": "Sorav Jain",
+                "role": "Business Analyst",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "name": "Deepak Kanakaraju",
+                "role": "Business Analyst",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+    ],
+        "dressCode": "Formal",
+        "ageRestriction": "18 and Above",
+        "eventTags": ["business"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },  
+    
+    {
+        "eventCategory": "Finance Conference",
+        "type": "Offline Event",
+        "details": {
+            "description": "A fincance seminar is a structured, interactive educational event—ranging from a few hours to multi-day sessions—designed to teach current marketing strategies, consumer behavior, and digital tools. It focuses on actionable insights through expert lectures, case studies, and workshops covering topics like branding, SEO, and ROI analytics.",
+            "eventFromDate": "Sat Dec 1 2023 . 10:00:00 AM IST",
+            "eventToDate": "Sat Dec 1 2023 . 12:00:00 PM IST",
+            "venue": "Andheri, Mumbai",
+            "cost": 2000,
+            "hostedBy":"Finance Experts"
+        },
+        "speakers": [
+            {
+                "name": "Radhika Gupta",
+                "role": "Finance Guru",
+                "image": "https://images.pexels.com/photos/36689542/pexels-photo-36689542.jpeg"
+            },
+            {
+                "name": "Anil Lamba",
+                "role": "Finance Guru",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+    ],
+        "dressCode": "Formal",
+        "ageRestriction": "No Restriction",
+        "eventTags": ["finance"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },  
+
+
+    {
+        "eventCategory": "Photography Conference",
+        "type": "Online Event",
+        "details": {
+            "description": "A photography conference is an industry gathering bringing together photographers, educators, and vendors for networking, education, and portfolio building. Key features include expert-led seminars, on-site live-model shoots, trade shows with gear discounts, and business-focused workshops for skill enhancement.",
+            "eventFromDate": "Mon Nov 14 2023 . 7:00:00 PM IST",
+            "eventToDate": "Mon Nov 14 2023 . 9:00:00 PM IST",
+            "venue": "Wakad, Pune",
+            "cost": 1000,
+            "hostedBy": "Photography Experts"
+        },
+        "speakers": [
+            {
+                "name": "Vicky Roy",
+                "role": "Photography Influencer",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            },
+            {
+                "name": "Sudhir Shivaram",
+                "role": "Photography Influencer",
+                "image": "https://images.unsplash.com/photo-1676195470090-7c90bf539b3b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            }
+    ],
+        "dressCode": "Casual",
+        "ageRestriction": "Below 60",
+        "eventTags": ["photography"],
+        "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1624&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }  
+    
+]
